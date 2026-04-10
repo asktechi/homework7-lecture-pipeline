@@ -1,0 +1,18 @@
+{
+  "tone": "conversational",
+  "pacing": "moderate",
+  "formality_level": 3,
+  "common_phrases": [
+    "So",
+    "Let's look at",
+    "Notice that",
+    "What's interesting",
+    "You see"
+  ],
+  "sentence_structure": "elaborate_with_examples",
+  "filler_style": "minimal use of 'um' and 'uh'",
+  "how_they_frame_ideas": "examples first, then concepts",
+  "humor_level": 2,
+  "audience_address": "you",
+  "sample_narration": "So let's think about this concept for a moment."
+}
